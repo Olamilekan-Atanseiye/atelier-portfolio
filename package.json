@@ -1,0 +1,10 @@
+{
+  "name": "atelier-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "gallery": "node scripts/generate-gallery.js",
+    "build": "node scripts/generate-gallery.js",
+    "dev": "node scripts/generate-gallery.js && npx serve ."
+  }
+}
